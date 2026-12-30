@@ -90,8 +90,16 @@ The links below identify the games and the developers credited on their store pa
 | [Xuan-Yuan Sword: The Scar of Sky](https://store.steampowered.com/app/1638220/) | DOMO Studio and SOFTSTAR ENTERTAINMENT |
 | [Chinese Paladin: Sword and Fairy](https://store.steampowered.com/app/695630/?l=english) | SOFTSTAR TECHNOLOGY (BEIJING) |
 
-### Copyright and trademarks
+### OpenSWD source code copyright
 
-The OpenSWD contributors retain their rights in the original engine code and documentation. All third-party artwork, text, and trademarks remain the property of their respective rights holders. The developer credits above do not establish current ownership.
+Copyright © 2026 OpenSWD contributors. All rights reserved.
+
+The original OpenSWD engine source code is provided for inspection and technical reference. Except as permitted by applicable law or [GitHub's Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service), the contributors grant no license to reproduce, modify, redistribute, or commercially exploit the source code.
+
+The OpenSWD contributors retain their rights in the original documentation.
+
+### Third-party rights and trademarks
+
+All third-party artwork, text, and trademarks remain the property of their respective rights holders. The developer credits above do not establish current ownership.
 
 The edited screenshots illustrate specific interface decisions. OpenSWD claims no ownership of the underlying game material and grants no permission to extract or redistribute it. This repository includes no original game source code, standalone game assets, resource conversion tools, or playable builds.
