@@ -1,0 +1,16 @@
+# Keep the preview limited to the reviewed sources and project documentation.
+*
+!/.gitignore
+!/README.md
+!/engine/
+!/engine/core/
+!/engine/core/checkpoint.hpp
+!/engine/core/cinema_block.hpp
+!/engine/core/controls.hpp
+!/engine/core/display.hpp
+!/engine/core/event.cpp
+!/engine/core/event.hpp
+!/engine/core/pacing.hpp
+!/engine/core/pages.hpp
+!/engine/core/pcm.hpp
+!/engine/core/resources.hpp
